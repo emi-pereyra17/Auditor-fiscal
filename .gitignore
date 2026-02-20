@@ -1,0 +1,18 @@
+# .NET
+**/bin/
+**/obj/
+**/.vs/
+*.user
+*.suo
+*.cache
+project.lock.json
+*.dll
+*.pdb
+*.exe
+
+# Archivos de configuración con secretos (usar User Secrets o variables de entorno)
+**/appsettings.Development.json
+
+# OS
+.DS_Store
+Thumbs.db

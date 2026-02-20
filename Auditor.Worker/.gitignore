@@ -1,0 +1,27 @@
+# Entorno y secretos
+.env
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Tests / cobertura
+.coverage
+htmlcov/
+.pytest_cache/

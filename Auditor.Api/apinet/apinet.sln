@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "apinet", "apinet\apinet.csproj", "{284A582E-C5E3-450D-9D86-8D83717A2413}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{284A582E-C5E3-450D-9D86-8D83717A2413}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{284A582E-C5E3-450D-9D86-8D83717A2413}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{284A582E-C5E3-450D-9D86-8D83717A2413}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{284A582E-C5E3-450D-9D86-8D83717A2413}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {532977B9-E10F-48D0-8B78-B0BB50FF5EC4}
+	EndGlobalSection
+EndGlobal
